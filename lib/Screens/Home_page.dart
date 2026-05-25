@@ -40,9 +40,9 @@ class _HomePageState extends State<HomePage> {
       ),
       body: BlocBuilder<GetWeatherCubit, WeatherState>(
         builder: (context, state) {
-          if (state is WeatherInitialState)
+          if (state is WeatherInitialState) {
             return NoWeather();
-          else if (state is WeatherLoadedState)
+          } else if (state is WeatherLoadedState)
             return WeatherdataBuilder(weatherModel: state.weatherModel);
           else {
             var tempcubit = BlocProvider.of<GetWeatherCubit>(context);

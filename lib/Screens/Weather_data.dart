@@ -8,7 +8,7 @@ import 'package:weather_app/Services/WeatherService.dart';
 
 class WeatherData extends StatefulWidget {
   final String reigon;
-  const WeatherData({required this.reigon});
+  const WeatherData({super.key, required this.reigon});
 
   @override
   State<WeatherData> createState() => _WeatherDataState();

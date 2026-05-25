@@ -2,7 +2,7 @@ import 'package:flutter/widgets.dart';
 
 class ErrWidget extends StatelessWidget {
   final String? errMessage;
-  ErrWidget({super.key, required this.errMessage});
+  const ErrWidget({super.key, required this.errMessage});
 
   @override
   Widget build(BuildContext context) {

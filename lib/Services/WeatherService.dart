@@ -1,6 +1,4 @@
-import 'dart:developer';
 import 'package:dio/dio.dart';
-import 'package:flutter/foundation.dart';
 import 'package:weather_app/Models/Weather_model.dart';
 
 class Weatherservice {
@@ -35,7 +33,6 @@ class Weatherservice {
         avgTemp: day['avgtemp_c'],
         pic: 'https:${jsondata['current']['condition']['icon']}',
       );
-      print(response);
       return weatherModel;
       /*
       log(day['maxtemp_c'].toString());

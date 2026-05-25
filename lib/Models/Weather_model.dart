@@ -1,6 +1,3 @@
-import 'package:dio/dio.dart';
-import 'package:flutter/foundation.dart';
-
 class WeatherModel {
   final double maxTemp;
   final double minTemp;

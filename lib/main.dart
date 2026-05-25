@@ -1,10 +1,6 @@
-import 'dart:developer';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:weather_app/Screens/Home_page.dart';
-import 'package:weather_app/Screens/Search_screen.dart';
-import 'package:weather_app/Services/WeatherService.dart';
 import 'package:weather_app/cubits/get_weather_cubit/get_weather_cubit.dart';
 import 'package:weather_app/cubits/get_weather_cubit/get_weather_cubit_states.dart';
 
